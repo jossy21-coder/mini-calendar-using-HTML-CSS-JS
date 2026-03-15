@@ -4,7 +4,7 @@ A simple and responsive **Mini Calendar** built using **HTML, CSS, and JavaScrip
 This project dynamically displays the **current day, date, month, and year** using JavaScript's `Date` object. It’s a great beginner-friendly project for learning DOM manipulation and basic UI design.
 
 ## 📸 Preview
-![Calendar Preview](preview.png)
+![Desktop View](https://github.com/jossy21-coder/mini-calendar-using-HTML-CSS-JS/blob/main/Screenshot%202026-03-15%20150656.png)
 
 ## 🚀 Features
 - Displays current **day, date, month, and year**
