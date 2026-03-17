@@ -32,7 +32,7 @@ mini-calendar/
 1. Download or clone this repository.
 
 ```bash
-git clone https://github.com/yourusername/mini-calendar.git
+git clone https://github.com/jossy21-coder/mini-calendar.git
 ```
 
 2. Open the project folder.
